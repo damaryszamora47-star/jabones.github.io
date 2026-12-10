@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contacto – El Taller del Jabón</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <img src="img/emblema.jpg" alt="" width="44" height="44">
+      El Taller del Jabón
+    </a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="mision.html">Misión y visión</a>
+      <a href="productos.html">Productos</a>
+      <a href="ingredientes.html">Ingredientes</a>
+      <a href="preparacion.html">Preparación</a>
+      <a href="opiniones.html">Opiniones</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+    <h2>Contacto y cómo llegar</h2>
+    <div class="contact">
+      <div>
+        <p>Cuéntanos qué jabones quieres y cuántos. Te respondemos el mismo día.</p>
+        <form action="mailto:contacto@tallerdeljabon.example" method="post" enctype="text/plain">
+          <label>Nombre<input name="nombre" autocomplete="name" required></label>
+          <label>Correo electrónico<input name="correo" type="email" autocomplete="email" required></label>
+          <label>Tu pedido o mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+      <div>
+        <div class="info">
+          <h3>Dónde estamos</h3>
+          <p><strong>Dirección:</strong> Av. Principal 123 y Calle Secundaria, Guayaquil, Ecuador</p>
+          <p><strong>Horario:</strong> Lunes a sábado, 9:00 a 18:00</p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/593963762975?text=Hola%2C%20tengo%20una%20consulta" target="_blank" rel="noopener">+593 96 376 2975</a></p>
+          <p><strong>Correo:</strong> eltallerdeljabon@gmail.com</p>
+        </div>
+        <iframe class="map" title="Mapa de El Taller del Jabón" src="https://www.google.com/maps?q=Guayaquil%2C%20Ecuador&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="actions">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Guayaquil%2C%20Ecuador" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Guayaquil%2C%20Ecuador" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div>
+      </div>
+    </div>
+</main>
+<footer>© 2026 El Taller del Jabón. Jabones artesanales naturales.</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Productos – El Taller del Jabón</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <img src="img/emblema.jpg" alt="" width="44" height="44">
+      El Taller del Jabón
+    </a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="mision.html">Misión y visión</a>
+      <a href="productos.html" aria-current="page">Productos</a>
+      <a href="ingredientes.html">Ingredientes</a>
+      <a href="preparacion.html">Preparación</a>
+      <a href="opiniones.html">Opiniones</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+    <h2>Nuestros jabones</h2>
+    <p>Cada barra pesa unos 100 g y dura semanas. Elige tu aroma favorito.</p>
+    <!--
+      CÓMO PONER LA IMAGEN DE CADA JABÓN:
+      1. Guarda tu imagen, GIF o video dentro de la carpeta img/
+      2. En la tarjeta del jabón, borra la línea <div class="slot">...</div>
+      3. Pon en su lugar UNA de estas dos líneas (cambia el nombre del archivo):
+         <img class="pic" src="img/fresa.gif" alt="Jabón de fresa">
+         <video class="pic" src="img/fresa.mp4" autoplay muted loop playsinline></video>
+    -->
+    <div class="grid">
+      <div class="card c-rojo"><!-- IMAGEN: Fresa --><img class="pic" src="img/fresa.jpeg" alt="Jabón de fresa"><h3>Fresa</h3><p>Suave y dulce, con aceite de coco. Ideal para manos.</p><div class="price">$3.50</div><a class="btn" href="https://wa.me/593999999999?text=Hola%2C%20quiero%20pedir%20el%20jab%C3%B3n%20de%20fresa" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+      <div class="card c-naranja"><!-- IMAGEN: Zapallo --><img class="pic" src="img/zapallo.jpg" alt="Jabón de zapallo"><h3>Zapallo</h3><p>Con pulpa de zapallo y avena. Hidrata y suaviza.</p><div class="price">$3.50</div><a class="btn" href="https://wa.me/593999999999?text=Hola%2C%20quiero%20pedir%20el%20jab%C3%B3n%20de%20zapallo" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+      <div class="card c-verde"><!-- IMAGEN: Hierbas y aloe --><img class="pic" src="img/aloe.jpg" alt="Jabón de aloe vera"><h3>Hierbas y aloe</h3><p>Frescura de menta y sábila para pieles sensibles.</p><div class="price">$3.50</div><a class="btn" href="https://wa.me/593999999999?text=Hola%2C%20quiero%20pedir%20el%20jab%C3%B3n%20de%20hierbas%20y%20aloe" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+      <div class="card c-celeste"><!-- IMAGEN: Brisa de agua --><img class="pic" src="img/manzanilla.jpeg" alt="Jabón de brisa de agua"><h3>Brisa de agua</h3><p>Ligero y limpio, con manzanilla y aceite de oliva.</p><div class="price">$3.50</div><a class="btn" href="https://wa.me/593999999999?text=Hola%2C%20quiero%20pedir%20el%20jab%C3%B3n%20de%20brisa%20de%20agua" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn" href="https://wa.me/593999999999?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20jabones" target="_blank" rel="noopener">Hacer un pedido por WhatsApp</a></p>
+</main>
+<footer>© 2026 El Taller del Jabón. Jabones artesanales naturales.</footer>
+</body>
+</html>
